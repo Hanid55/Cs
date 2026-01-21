@@ -1,0 +1,7 @@
+
+Welcome to our website!
+
+<script>alert('XSS Attack!')</script>
+
+Here is more content.
+<img src="x" onerror="javascript:alert('xss')">

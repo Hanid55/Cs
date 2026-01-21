@@ -1,0 +1,624 @@
+INFO 2026-01-22 00:19:43,535 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 00:19:43,535 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 00:19:43,539 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 00:19:43,591 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 00:19:43,592 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 00:19:43,669 services Decision engine: risk=0.75, severity=high, mode=auto
+INFO 2026-01-22 00:19:43,670 engine Sanitizing Arima Kishou_ This guy is a reaper!!.jpg using ImageSanitizer
+INFO 2026-01-22 00:21:50,463 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 00:21:50,464 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 00:21:50,465 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 00:21:50,489 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 00:21:50,490 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 00:21:50,602 services Decision engine: risk=0.75, severity=high, mode=manual
+INFO 2026-01-22 00:25:57,332 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 00:25:57,333 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 00:25:57,336 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 00:25:57,336 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 00:25:57,337 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 00:25:57,366 services Decision engine: risk=0.75, severity=high, mode=manual
+INFO 2026-01-22 00:26:11,601 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 00:26:11,601 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 00:26:11,603 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 00:26:11,633 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 00:26:11,634 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 00:26:11,704 services Decision engine: risk=0.75, severity=high, mode=manual
+INFO 2026-01-22 00:27:09,057 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 00:27:09,057 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 00:27:09,059 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 00:27:09,059 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 00:27:09,060 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 00:27:09,137 services Decision engine: risk=0.75, severity=high, mode=manual
+INFO 2026-01-22 00:41:12,661 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 00:41:12,661 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 00:41:12,662 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 00:41:12,732 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 00:41:12,733 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 00:41:12,759 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 00:42:13,276 engine Sanitizing Arima Kishou_ This guy is a reaper!!.jpg using ImageSanitizer
+INFO 2026-01-22 01:05:47,504 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:05:47,504 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:05:47,506 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:05:47,558 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 01:05:47,559 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 01:05:47,630 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 01:06:08,118 engine Sanitizing Arima Kishou_ This guy is a reaper!!.jpg using ImageSanitizer
+INFO 2026-01-22 01:31:22,595 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:31:22,595 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:31:22,600 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:31:22,641 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 01:31:22,643 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 01:31:22,713 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 01:32:20,837 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:32:20,837 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:32:20,840 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:32:20,866 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 01:32:20,867 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 01:32:20,941 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 01:36:20,208 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:36:20,208 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:36:20,211 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:36:20,257 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 01:36:20,258 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 01:36:20,329 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 01:36:33,836 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:36:33,836 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:36:33,840 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:36:33,884 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:36:33,885 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 01:36:33,956 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 01:36:57,806 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:36:57,807 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:36:57,808 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:36:57,837 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 01:36:57,838 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 01:36:57,913 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 01:41:07,911 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:41:07,911 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:41:07,913 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:41:07,963 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 01:41:07,964 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:41:08,036 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 01:41:47,355 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:41:47,355 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:41:47,360 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:41:47,401 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:41:47,402 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:41:47,473 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 01:42:11,349 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:42:11,349 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:42:11,351 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:42:11,376 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 01:42:11,377 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:42:11,451 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 01:42:35,442 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:42:35,443 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:42:35,446 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:42:35,466 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:42:35,467 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:42:35,537 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 01:42:53,874 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:42:53,874 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:42:53,878 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:42:54,002 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 01:42:54,003 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:42:54,072 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 01:43:03,363 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:43:03,363 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:43:03,367 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:43:03,427 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 01:43:03,428 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:43:03,498 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 01:43:42,301 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:43:42,301 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:43:42,301 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:43:42,302 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:43:42,303 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:43:42,372 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 01:43:48,611 pipeline Scanner file_id: critical (1.00)
+INFO 2026-01-22 01:43:48,612 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:43:48,612 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 01:43:48,612 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:43:48,613 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 01:43:48,686 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 01:44:10,171 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 01:44:10,171 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:44:10,172 pipeline Scanner code: clean (0.00)
+WARNING 2026-01-22 01:44:10,314 pipeline LSB analysis error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\1eda3820-d98f-4a5f-ba0c-4ec1659b63ce.png'
+INFO 2026-01-22 01:44:10,314 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:44:10,315 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:44:10,388 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 01:44:36,803 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:44:36,804 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:44:36,805 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:44:36,806 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:44:36,807 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:44:36,882 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 01:44:44,985 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 01:44:44,985 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:44:44,985 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:44:44,986 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:44:44,987 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:44:45,058 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 01:44:53,733 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 01:44:53,733 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 01:44:53,735 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 01:44:53,735 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:44:53,736 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:44:53,806 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 01:45:02,648 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 01:45:02,652 pipeline Scanner archive: critical (1.00)
+INFO 2026-01-22 01:45:02,652 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:45:02,652 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:45:02,653 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:45:02,728 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 01:45:35,292 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 01:45:35,293 pipeline Scanner archive: high (0.65)
+INFO 2026-01-22 01:45:35,293 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 01:45:35,293 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 01:45:35,294 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 01:45:35,368 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 02:04:53,412 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:04:53,413 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:04:53,413 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:04:53,505 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:04:53,505 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:04:53,532 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:04:53,532 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+ERROR 2026-01-22 02:04:53,533 engine Image sanitization error: broken data stream when reading image file
+INFO 2026-01-22 02:14:02,851 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:14:02,851 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:14:02,852 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:14:02,883 pipeline Scanner stego: critical (1.00)
+INFO 2026-01-22 02:14:02,884 pipeline Scanner signature: critical (1.00)
+INFO 2026-01-22 02:14:02,909 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:14:28,273 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:14:28,274 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:14:28,275 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:14:28,300 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 02:14:28,301 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:14:28,372 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:14:31,743 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:14:31,743 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:14:31,744 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:14:31,775 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:14:31,776 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:14:31,847 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:16:23,627 engine Sanitizing image_with_hidden_zip.png using ImageSanitizer
+INFO 2026-01-22 02:17:12,878 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:17:12,879 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:12,879 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:17:12,883 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:17:12,884 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:12,955 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:17:16,713 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:17:16,714 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:16,714 pipeline Scanner code: clean (0.00)
+WARNING 2026-01-22 02:17:16,807 pipeline LSB analysis error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\dfa5908f-3406-4090-9d7b-517f4538577c.png'
+INFO 2026-01-22 02:17:16,808 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:17:16,808 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:16,834 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:17:20,028 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:17:20,028 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:20,029 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:17:20,030 pipeline Scanner stego: critical (1.00)
+INFO 2026-01-22 02:17:20,031 pipeline Scanner signature: critical (1.00)
+INFO 2026-01-22 02:17:20,101 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:17:36,647 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:17:36,648 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:36,648 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:17:36,650 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 02:17:36,651 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:36,724 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:17:43,223 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:17:43,225 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:43,226 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:17:43,226 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:17:43,226 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:43,255 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:17:46,466 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:17:46,466 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:46,466 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:17:46,466 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:17:46,467 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:46,537 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:17:49,657 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:17:49,658 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:49,658 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 02:17:49,659 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:17:49,659 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:49,734 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 02:17:52,676 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:17:52,677 pipeline Scanner archive: high (0.65)
+INFO 2026-01-22 02:17:52,677 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:17:52,677 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:17:52,678 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:52,751 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 02:17:55,783 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:17:55,783 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:55,784 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:17:55,784 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:17:55,784 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:17:55,856 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:17:59,683 pipeline Scanner file_id: medium (0.35)
+INFO 2026-01-22 02:17:59,684 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:17:59,685 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 02:17:59,685 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:17:59,686 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 02:17:59,758 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 02:18:03,696 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:03,697 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:03,697 pipeline Scanner code: medium (0.35)
+INFO 2026-01-22 02:18:03,703 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 02:18:03,704 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:03,779 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:18:21,309 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:21,309 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:21,309 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:21,311 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:18:21,311 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:21,382 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:18:24,905 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:24,906 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:24,908 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:24,935 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:18:24,936 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:25,008 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:18:27,375 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:27,375 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:27,378 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:27,404 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:18:27,405 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:27,479 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:18:29,505 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:29,505 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:29,507 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:29,532 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:18:29,534 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:29,605 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:18:34,103 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:34,104 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:34,105 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:34,132 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:18:34,134 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:34,204 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:18:37,631 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:37,631 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:37,638 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:37,807 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:18:37,808 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:37,881 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:18:41,712 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:41,712 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:41,714 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:41,741 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:18:41,743 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:41,815 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:18:52,925 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:18:52,925 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:18:52,926 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:18:52,945 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:18:52,947 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:18:53,023 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:19:18,865 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:19:18,865 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:19:18,866 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:19:18,897 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:19:18,898 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:19:18,968 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:19:26,336 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:19:26,336 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:19:26,336 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:19:26,339 pipeline Scanner stego: critical (1.00)
+INFO 2026-01-22 02:19:26,340 pipeline Scanner signature: critical (1.00)
+INFO 2026-01-22 02:19:26,365 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:19:41,973 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:19:41,973 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:19:41,975 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:19:42,003 pipeline Scanner stego: low (0.15)
+INFO 2026-01-22 02:19:42,005 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:19:42,075 services Decision engine: risk=0.15, severity=low, mode=hybrid
+INFO 2026-01-22 02:32:47,758 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:32:47,759 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:32:47,759 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:32:47,793 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:32:47,794 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:32:47,868 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:32:47,869 engine Sanitizing clean_image.png using ImageSanitizer
+INFO 2026-01-22 02:32:51,347 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:32:51,348 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:32:51,348 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:32:51,374 pipeline Scanner stego: critical (1.00)
+INFO 2026-01-22 02:32:51,375 pipeline Scanner signature: critical (1.00)
+INFO 2026-01-22 02:32:51,447 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:35:15,545 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:35:15,545 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:35:15,546 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:35:15,587 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:35:15,588 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:35:15,617 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:35:15,617 engine Sanitizing 826241e1-1607-4eba-958b-4fe293d20649_sanitized.png using ImageSanitizer
+INFO 2026-01-22 02:35:28,500 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:35:28,500 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:35:28,502 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:35:28,544 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:35:28,545 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:35:28,570 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:35:28,570 engine Sanitizing 72ca51bc-c11c-45aa-9356-3ebc29601e33_sanitized.jpg using ImageSanitizer
+INFO 2026-01-22 02:35:36,642 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:35:36,643 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:35:36,645 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:35:36,682 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:35:36,683 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:35:36,756 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:35:36,756 engine Sanitizing 84592493-3a2c-4fc0-99f3-0e68ae7fad9c_sanitized.jpg using ImageSanitizer
+INFO 2026-01-22 02:35:41,013 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:35:41,014 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:35:41,015 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:35:41,052 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:35:41,053 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:35:41,078 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:35:41,079 engine Sanitizing Arima Kishou_ This guy is a reaper!!.jpg using ImageSanitizer
+INFO 2026-01-22 02:35:47,531 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:35:47,531 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:35:47,537 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:35:47,718 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:35:47,719 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:35:47,795 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:35:47,795 engine Sanitizing confusion_matrix.png using ImageSanitizer
+INFO 2026-01-22 02:36:05,179 pipeline Scanner file_id: medium (0.35)
+INFO 2026-01-22 02:36:05,179 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:36:05,187 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 02:36:05,187 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:36:05,188 pipeline Scanner signature: critical (1.00)
+INFO 2026-01-22 02:36:05,261 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:36:10,122 pipeline Scanner file_id: medium (0.35)
+INFO 2026-01-22 02:36:10,122 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:36:10,127 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 02:36:10,127 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:36:10,127 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 02:36:10,199 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 02:36:14,809 pipeline Scanner file_id: medium (0.35)
+INFO 2026-01-22 02:36:14,809 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:36:14,810 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 02:36:14,810 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:36:14,811 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:36:14,878 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:36:33,360 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:36:33,360 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:36:33,360 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:36:33,367 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:36:33,368 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:36:33,423 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:36:33,423 engine Sanitizing clean_image.png using ImageSanitizer
+INFO 2026-01-22 02:37:12,758 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:37:12,758 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:37:12,758 pipeline Scanner code: clean (0.00)
+WARNING 2026-01-22 02:37:12,794 pipeline Chi-square LSB analysis error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\98886cc9-ebce-474c-85e9-98c33129e1c5.png'
+INFO 2026-01-22 02:37:12,794 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:37:12,795 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:37:12,864 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:37:16,354 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:37:16,355 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:37:16,355 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:37:16,360 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:37:16,361 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:37:16,436 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:37:16,436 engine Sanitizing clean_image.png using ImageSanitizer
+INFO 2026-01-22 02:40:05,396 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:40:05,397 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:40:05,398 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:40:05,439 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:40:05,440 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:40:05,514 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:40:05,515 engine Sanitizing a.jpg using ImageSanitizer
+INFO 2026-01-22 02:42:11,814 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:42:11,814 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:42:11,814 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:42:11,847 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:42:11,847 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:42:11,917 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:42:11,917 engine Sanitizing clean_image.png using ImageSanitizer
+INFO 2026-01-22 02:43:13,727 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:43:13,727 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:43:13,728 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:43:13,755 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:43:13,756 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:43:13,802 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:43:48,827 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:43:48,827 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:43:48,829 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:43:48,858 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:43:48,859 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:43:48,931 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:44:01,081 pipeline Scanner file_id: medium (0.35)
+INFO 2026-01-22 02:44:01,081 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:01,085 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 02:44:01,086 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:44:01,086 pipeline Scanner signature: critical (1.00)
+INFO 2026-01-22 02:44:01,157 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:44:14,033 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:44:14,033 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:14,034 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:14,034 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:44:14,035 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:44:14,105 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:44:17,188 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:44:17,188 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:17,191 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:17,192 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:44:17,193 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:44:17,265 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:44:19,241 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:44:19,241 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:19,243 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:19,244 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:44:19,245 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:44:19,309 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:44:36,359 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:44:36,359 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:36,360 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:36,394 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:44:36,394 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:44:36,463 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:44:40,723 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:44:40,723 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:40,723 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:40,724 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:44:40,724 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:44:40,748 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:44:40,748 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+ERROR 2026-01-22 02:44:40,749 engine Image sanitization error: broken data stream when reading image file
+INFO 2026-01-22 02:44:44,750 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:44:44,751 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:44,751 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:44,752 pipeline Scanner stego: critical (1.00)
+INFO 2026-01-22 02:44:44,752 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:44:44,821 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:44:48,536 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:44:48,537 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:48,537 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:48,538 pipeline Scanner stego: critical (1.00)
+INFO 2026-01-22 02:44:48,538 pipeline Scanner signature: critical (1.00)
+INFO 2026-01-22 02:44:48,608 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:44:56,154 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:44:56,154 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:56,155 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:44:56,155 pipeline Scanner stego: high (0.65)
+INFO 2026-01-22 02:44:56,156 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:44:56,226 services Decision engine: risk=0.65, severity=high, mode=hybrid
+INFO 2026-01-22 02:44:59,922 pipeline Scanner file_id: critical (1.00)
+INFO 2026-01-22 02:44:59,922 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:44:59,922 pipeline Scanner code: high (0.65)
+INFO 2026-01-22 02:44:59,923 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:44:59,923 pipeline Scanner signature: high (0.65)
+INFO 2026-01-22 02:44:59,995 services Decision engine: risk=1.00, severity=critical, mode=hybrid
+INFO 2026-01-22 02:45:03,539 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:45:03,541 pipeline Scanner archive: high (0.65)
+INFO 2026-01-22 02:45:03,541 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:45:03,541 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:45:03,542 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:45:03,588 services Decision engine: risk=0.75, severity=high, mode=hybrid
+INFO 2026-01-22 02:45:32,338 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:45:32,339 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:45:32,341 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:45:32,342 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:45:32,343 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:45:32,368 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:54:00,994 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:54:00,994 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:54:00,995 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:54:01,023 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:54:01,024 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:54:01,093 services Decision engine: risk=0.00, severity=clean, mode=hybrid
+INFO 2026-01-22 02:55:18,961 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:55:18,961 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:55:18,962 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:55:18,962 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:55:18,963 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:55:18,996 services Decision engine: risk=0.35, severity=medium, mode=hybrid
+INFO 2026-01-22 02:55:18,997 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+ERROR 2026-01-22 02:55:18,997 engine Image sanitization error: broken data stream when reading image file
+INFO 2026-01-22 02:56:18,777 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 02:56:18,777 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:56:18,777 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:56:18,778 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 02:56:18,778 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:56:18,844 services Decision engine: risk=0.35, severity=medium, mode=manual
+INFO 2026-01-22 02:56:29,180 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+ERROR 2026-01-22 02:56:29,181 engine Image sanitization error: broken data stream when reading image file
+INFO 2026-01-22 02:56:55,856 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 02:56:55,856 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 02:56:55,856 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 02:56:55,899 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 02:56:55,900 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 02:56:55,973 services Decision engine: risk=0.65, severity=high, mode=manual
+INFO 2026-01-22 02:57:00,611 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 02:57:00,611 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\865fd8d1-4664-4093-9faa-76d935fa5375.png'
+INFO 2026-01-22 02:58:00,737 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+ERROR 2026-01-22 02:58:00,737 engine Image sanitization error: broken data stream when reading image file
+INFO 2026-01-22 03:01:04,564 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 03:01:04,622 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\865fd8d1-4664-4093-9faa-76d935fa5375.png'
+INFO 2026-01-22 03:01:16,206 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 03:01:16,206 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:01:16,206 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:01:16,207 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:01:16,208 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:01:16,256 services Decision engine: risk=0.00, severity=clean, mode=manual
+INFO 2026-01-22 03:01:20,210 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 03:01:20,210 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:01:20,211 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:01:20,212 pipeline Scanner stego: critical (1.00)
+INFO 2026-01-22 03:01:20,212 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:01:20,288 services Decision engine: risk=1.00, severity=critical, mode=manual
+INFO 2026-01-22 03:01:27,543 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 03:01:27,543 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:01:27,544 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:01:27,544 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 03:01:27,545 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:01:27,616 services Decision engine: risk=0.35, severity=medium, mode=manual
+INFO 2026-01-22 03:01:33,830 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+ERROR 2026-01-22 03:01:33,830 engine Image sanitization error: broken data stream when reading image file
+INFO 2026-01-22 03:02:25,270 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 03:02:25,271 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:02:25,271 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:02:25,272 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:02:25,272 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:02:25,329 services Decision engine: risk=0.65, severity=high, mode=manual
+INFO 2026-01-22 03:02:48,235 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 03:02:48,236 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\c5fe9e86-775d-43fa-8489-39aaa819ed58.png'
+INFO 2026-01-22 03:02:59,644 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 03:02:59,644 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:02:59,645 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:02:59,645 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:02:59,646 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:02:59,719 services Decision engine: risk=0.65, severity=high, mode=auto
+INFO 2026-01-22 03:06:29,382 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 03:06:29,440 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\c5fe9e86-775d-43fa-8489-39aaa819ed58.png'
+INFO 2026-01-22 03:06:47,539 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 03:06:47,539 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:06:47,540 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:06:47,541 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:06:47,542 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:06:47,615 services Decision engine: risk=0.65, severity=high, mode=auto
+INFO 2026-01-22 03:06:55,417 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 03:06:55,418 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\c5fe9e86-775d-43fa-8489-39aaa819ed58.png'
+INFO 2026-01-22 03:07:05,911 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+INFO 2026-01-22 03:07:15,526 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+INFO 2026-01-22 03:07:24,574 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 03:07:24,575 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\c5fe9e86-775d-43fa-8489-39aaa819ed58.png'
+INFO 2026-01-22 03:16:51,539 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 03:16:51,539 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:16:51,540 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:16:51,656 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:16:51,657 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:16:51,729 services Decision engine: risk=0.00, severity=clean, mode=auto
+INFO 2026-01-22 03:17:00,789 pipeline Scanner file_id: high (0.65)
+INFO 2026-01-22 03:17:00,789 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:17:00,789 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:17:00,939 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:17:00,940 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:17:01,012 services Decision engine: risk=0.65, severity=high, mode=auto
+INFO 2026-01-22 03:17:01,012 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 03:17:01,013 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\c7c05327-4212-4516-b8a9-7ab3a7a2a834.png'
+INFO 2026-01-22 03:17:06,661 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 03:17:06,661 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:17:06,661 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:17:06,662 pipeline Scanner stego: medium (0.35)
+INFO 2026-01-22 03:17:06,662 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:17:06,735 services Decision engine: risk=0.35, severity=medium, mode=auto
+INFO 2026-01-22 03:17:06,735 engine Sanitizing image_with_hidden_data.png using ImageSanitizer
+INFO 2026-01-22 03:17:12,907 engine Sanitizing fake_image.png using ImageSanitizer
+ERROR 2026-01-22 03:17:12,908 engine Image sanitization error: cannot identify image file 'C:\\Users\\User\\Documents\\CS project\\storage\\temp\\865fd8d1-4664-4093-9faa-76d935fa5375.png'
+INFO 2026-01-22 03:18:03,510 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 03:18:03,510 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:18:03,511 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:18:03,511 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:18:03,512 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:18:03,578 services Decision engine: risk=0.00, severity=clean, mode=auto
+INFO 2026-01-22 03:18:20,205 pipeline Scanner file_id: clean (0.00)
+INFO 2026-01-22 03:18:20,205 pipeline Scanner archive: clean (0.00)
+INFO 2026-01-22 03:18:20,206 pipeline Scanner code: clean (0.00)
+INFO 2026-01-22 03:18:20,207 pipeline Scanner stego: clean (0.00)
+INFO 2026-01-22 03:18:20,207 pipeline Scanner signature: clean (0.00)
+INFO 2026-01-22 03:18:20,252 services Decision engine: risk=0.00, severity=clean, mode=auto
